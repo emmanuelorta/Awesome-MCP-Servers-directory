@@ -267,6 +267,7 @@ MCP servers related to Location Services
 MCP servers related to Marketing
 
 - [Audiense Insights](https://github.com/AudienseCo/mcp-audiense-insights) - Marketing insights and audience analysis from Audiense reports, covering demographic, cultural, influencer, and content engagement analysis
+- [CrawlCheck](https://github.com/emmanuelorta/crawlcheck-core) - MIT-licensed modules and hosted remote MCP server (`https://crawlcheck.io/mcp`, 29 tools, no auth) for checking AI crawler `robots.txt` policies, verifying crawler IP logs, and auditing agent-facing site files
 
 ## Monitoring
 
